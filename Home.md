@@ -30,13 +30,13 @@
 <br><br>
 `{guild-vanity-URL-uses}` - `[int]`, That's how many times the unique invitation (if any) was used.
 <br><br>
-`{guild-users-presence-offline}` - `[int]`, Number of users whose status is `Offline'.
+`{guild-users-presence-offline}` - `[int]`, Number of users whose status is `Offline`.
 <br><br>
-`{guild-users-presence-online}` - `[int]`, Number of users whose status is `Online'.
+`{guild-users-presence-online}` - `[int]`, Number of users whose status is `Online`.
 <br><br>
-`{guild-users-presence-idle}` - `[int]`, The number of users whose status is `Inactive'.
+`{guild-users-presence-idle}` - `[int]`, The number of users whose status is `Inactive`.
 <br><br>
-`{guild-users-presence-dnd}` - `[int]`, The number of users whose status is `Do not disturb'.
+`{guild-users-presence-dnd}` - `[int]`, The number of users whose status is `Do not disturb`.
 <br><br>
 `{guild-bots-presence-offline}` - `[int]`, The number of bots whose status is `Offline`.
 <br><br>
@@ -44,7 +44,7 @@
 <br><br>
 `{guild-bots-presence-idle}` - `[int]`, The number of bots whose status is `Inactive`.
 <br><br>
-`{guild-bots-presence-dnd}` - `[int]`, The number of bots whose status is `Do not disturb'.
+`{guild-bots-presence-dnd}` - `[int]`, The number of bots whose status is `Do not disturb`.
 </details>
 <details>
 <summary>Bot</summary>
