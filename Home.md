@@ -2,7 +2,6 @@
 ## Available modifiers:
 <details>
 <summary>Guild</summary>
-<br><br><br>
 `{guild-approximate-members-count}` - `[int]`, The approximate number of members of the server, useful to understand the size of the guild.
 <br><br>
 `{guild-approximate-presences-count}` - `[int]`, The approximate number of server members in the network, useful to understand the size of the guild.
@@ -47,7 +46,6 @@
 <br><br>
 `{guild-bots-presence-dnd}` - `[int]`, The number of bots whose status is `Do not disturb'.
 </details>
-
 <details>
 <summary>Bot</summary>
 `{bot-network-status}` - `[string]`, Bot connection status to discord API
