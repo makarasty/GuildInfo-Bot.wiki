@@ -1,4 +1,3 @@
-# Welcome to the GuildInfo-Bot wiki!
 ## Available modifiers:
 <details>
 <summary>Guild</summary>
